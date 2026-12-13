@@ -1,0 +1,6 @@
+Rahul Sharma
+rahul@example.com | +91 9876543210
+Education: B.Tech Computer Science
+Skills: Python, SQL, Pandas, Git, Machine Learning
+Projects: Spam classifier using scikit-learn, Sales dashboard
+Experience: Data analyst intern - built reports with Excel and SQL
